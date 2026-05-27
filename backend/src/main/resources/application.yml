@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: teachgram-backend
+  datasource:
+    url: jdbc:postgresql://localhost:5432/teachgram
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+    show-sql: false
+    open-in-view: false
+
+server:
+  port: 8080
+
+app:
+  cors:
+    allowed-origins: http://localhost:5173
+  jwt:
+    secret: troque-este-segredo-em-producao-com-no-minimo-256-bits-aaaaaaaaaaaa
+    expiration-ms: 86400000

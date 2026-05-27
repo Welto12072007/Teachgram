@@ -1,0 +1,18 @@
+# Geral
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Backend
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/HELP.md
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# Docker volumes (caso queira usar bind)
+data/
